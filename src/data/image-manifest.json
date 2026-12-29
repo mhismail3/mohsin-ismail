@@ -35,6 +35,138 @@
     },
     "blur": "data:image/webp;base64,UklGRjQAAABXRUJQVlA4ICgAAACwAgCdASoUAAsAPzmGuVO0qSWisAgCkCcJaQAAeyAA/uyJe6RR+gAA"
   },
+  "/posts/2026-12-29-a-test-that-couldnt-get-better/plans.png": {
+    "original": "/posts/2026-12-29-a-test-that-couldnt-get-better/plans.png",
+    "width": 1600,
+    "height": 996,
+    "srcset": {
+      "400": "/optimized/posts/2026-12-29-a-test-that-couldnt-get-better/plans-400w.png",
+      "800": "/optimized/posts/2026-12-29-a-test-that-couldnt-get-better/plans-800w.png",
+      "1200": "/optimized/posts/2026-12-29-a-test-that-couldnt-get-better/plans-1200w.png",
+      "1600": "/optimized/posts/2026-12-29-a-test-that-couldnt-get-better/plans-1600w.png"
+    },
+    "webp": {
+      "400": "/optimized/posts/2026-12-29-a-test-that-couldnt-get-better/plans-400w.webp",
+      "800": "/optimized/posts/2026-12-29-a-test-that-couldnt-get-better/plans-800w.webp",
+      "1200": "/optimized/posts/2026-12-29-a-test-that-couldnt-get-better/plans-1200w.webp",
+      "1600": "/optimized/posts/2026-12-29-a-test-that-couldnt-get-better/plans-1600w.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAADwAgCdASoUAAwAPzmGuVQvKSWjMAgB4CcJZwDImC0kAAD+7fWWS05nOl4EAA=="
+  },
+  "/posts/2026-12-29-my-last-tap/handover.png": {
+    "original": "/posts/2026-12-29-my-last-tap/handover.png",
+    "width": 1600,
+    "height": 1236,
+    "srcset": {
+      "400": "/optimized/posts/2026-12-29-my-last-tap/handover-400w.png",
+      "800": "/optimized/posts/2026-12-29-my-last-tap/handover-800w.png",
+      "1200": "/optimized/posts/2026-12-29-my-last-tap/handover-1200w.png",
+      "1600": "/optimized/posts/2026-12-29-my-last-tap/handover-1600w.png"
+    },
+    "webp": {
+      "400": "/optimized/posts/2026-12-29-my-last-tap/handover-400w.webp",
+      "800": "/optimized/posts/2026-12-29-my-last-tap/handover-800w.webp",
+      "1200": "/optimized/posts/2026-12-29-my-last-tap/handover-1200w.webp",
+      "1600": "/optimized/posts/2026-12-29-my-last-tap/handover-1600w.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAADwAgCdASoUAA8APzmGuVOvKSWisAgB4CcJZwDLLC0kAAD+7f3gwbMDTAAAAA=="
+  },
+  "/posts/2026-12-29-opening-the-same-chat/delta.png": {
+    "original": "/posts/2026-12-29-opening-the-same-chat/delta.png",
+    "width": 1600,
+    "height": 1090,
+    "srcset": {
+      "400": "/optimized/posts/2026-12-29-opening-the-same-chat/delta-400w.png",
+      "800": "/optimized/posts/2026-12-29-opening-the-same-chat/delta-800w.png",
+      "1200": "/optimized/posts/2026-12-29-opening-the-same-chat/delta-1200w.png",
+      "1600": "/optimized/posts/2026-12-29-opening-the-same-chat/delta-1600w.png"
+    },
+    "webp": {
+      "400": "/optimized/posts/2026-12-29-opening-the-same-chat/delta-400w.webp",
+      "800": "/optimized/posts/2026-12-29-opening-the-same-chat/delta-800w.webp",
+      "1200": "/optimized/posts/2026-12-29-opening-the-same-chat/delta-1200w.webp",
+      "1600": "/optimized/posts/2026-12-29-opening-the-same-chat/delta-1600w.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAADQAgCdASoUAA4APzmGulQvKSWjMAgB4CcJZwAAhAwAAP7ttWFte8RxiwAAAA=="
+  },
+  "/posts/2026-12-29-same-tab-same-address/reload.png": {
+    "original": "/posts/2026-12-29-same-tab-same-address/reload.png",
+    "width": 1600,
+    "height": 1094,
+    "srcset": {
+      "400": "/optimized/posts/2026-12-29-same-tab-same-address/reload-400w.png",
+      "800": "/optimized/posts/2026-12-29-same-tab-same-address/reload-800w.png",
+      "1200": "/optimized/posts/2026-12-29-same-tab-same-address/reload-1200w.png",
+      "1600": "/optimized/posts/2026-12-29-same-tab-same-address/reload-1600w.png"
+    },
+    "webp": {
+      "400": "/optimized/posts/2026-12-29-same-tab-same-address/reload-400w.webp",
+      "800": "/optimized/posts/2026-12-29-same-tab-same-address/reload-800w.webp",
+      "1200": "/optimized/posts/2026-12-29-same-tab-same-address/reload-1200w.webp",
+      "1600": "/optimized/posts/2026-12-29-same-tab-same-address/reload-1600w.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAADwAgCdASoUAA4APzmGuVOvKSWisAgB4CcJZwDImDBsAAD+7fTL8Dady0VncgAA"
+  },
+  "/posts/2026-12-29-the-first-frame-of-a-drag/frames.png": {
+    "original": "/posts/2026-12-29-the-first-frame-of-a-drag/frames.png",
+    "width": 720,
+    "height": 234,
+    "srcset": {
+      "400": "/optimized/posts/2026-12-29-the-first-frame-of-a-drag/frames-400w.png"
+    },
+    "webp": {
+      "400": "/optimized/posts/2026-12-29-the-first-frame-of-a-drag/frames-400w.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADwAgCdASoUAAcAPzmGulOvKKWisAgB4CcJZACdAC5JAAD+3mvDxfri5sjDPWnSmR0bR2AJ0qOQAA=="
+  },
+  "/posts/2026-12-29-the-first-frame-of-a-drag/trace.png": {
+    "original": "/posts/2026-12-29-the-first-frame-of-a-drag/trace.png",
+    "width": 1200,
+    "height": 1100,
+    "srcset": {
+      "400": "/optimized/posts/2026-12-29-the-first-frame-of-a-drag/trace-400w.png",
+      "800": "/optimized/posts/2026-12-29-the-first-frame-of-a-drag/trace-800w.png",
+      "1200": "/optimized/posts/2026-12-29-the-first-frame-of-a-drag/trace-1200w.png"
+    },
+    "webp": {
+      "400": "/optimized/posts/2026-12-29-the-first-frame-of-a-drag/trace-400w.webp",
+      "800": "/optimized/posts/2026-12-29-the-first-frame-of-a-drag/trace-800w.webp",
+      "1200": "/optimized/posts/2026-12-29-the-first-frame-of-a-drag/trace-1200w.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAADwAgCdASoUABIAPzmUwVmvKicjqAgB4CcJaQAAPaUIAAD+7daRSFdhw4AAAA=="
+  },
+  "/posts/2026-12-29-writing-back-on-paper/eraser.png": {
+    "original": "/posts/2026-12-29-writing-back-on-paper/eraser.png",
+    "width": 1600,
+    "height": 896,
+    "srcset": {
+      "400": "/optimized/posts/2026-12-29-writing-back-on-paper/eraser-400w.png",
+      "800": "/optimized/posts/2026-12-29-writing-back-on-paper/eraser-800w.png",
+      "1200": "/optimized/posts/2026-12-29-writing-back-on-paper/eraser-1200w.png",
+      "1600": "/optimized/posts/2026-12-29-writing-back-on-paper/eraser-1600w.png"
+    },
+    "webp": {
+      "400": "/optimized/posts/2026-12-29-writing-back-on-paper/eraser-400w.webp",
+      "800": "/optimized/posts/2026-12-29-writing-back-on-paper/eraser-800w.webp",
+      "1200": "/optimized/posts/2026-12-29-writing-back-on-paper/eraser-1200w.webp",
+      "1600": "/optimized/posts/2026-12-29-writing-back-on-paper/eraser-1600w.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAADwAgCdASoUAAsAPzmGuVQvKSWjMAgB4CcJZwDE2C0kAAD+7XNnPTtfUAhAAA=="
+  },
+  "/posts/2026-12-29-writing-back-on-paper/pacing.png": {
+    "original": "/posts/2026-12-29-writing-back-on-paper/pacing.png",
+    "width": 1066,
+    "height": 832,
+    "srcset": {
+      "400": "/optimized/posts/2026-12-29-writing-back-on-paper/pacing-400w.png",
+      "800": "/optimized/posts/2026-12-29-writing-back-on-paper/pacing-800w.png"
+    },
+    "webp": {
+      "400": "/optimized/posts/2026-12-29-writing-back-on-paper/pacing-400w.webp",
+      "800": "/optimized/posts/2026-12-29-writing-back-on-paper/pacing-800w.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRjQAAABXRUJQVlA4ICgAAACwAgCdASoUABAAPzmGulQvKSWjMAgB4CcJaQAAeyAA/u4v5D8LAAAA"
+  },
   "/projects/brackets-editor-theme/cover.jpg": {
     "original": "/projects/brackets-editor-theme/cover.jpg",
     "width": 2752,
@@ -116,6 +248,62 @@
       "1200": "/optimized/projects/frontier-economics/chart-1200w.webp"
     },
     "blur": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAADwAgCdASoUAAoAPzmGulOvKKWisAgB4CcJZwDG9DBsAAD+7Y43vf2AAAA="
+  },
+  "/projects/glass-lab/button.png": {
+    "original": "/projects/glass-lab/button.png",
+    "width": 552,
+    "height": 1200,
+    "srcset": {
+      "400": "/optimized/projects/glass-lab/button-400w.png"
+    },
+    "webp": {
+      "400": "/optimized/projects/glass-lab/button-400w.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4WAoAAAAQAAAACAAAEwAAQUxQSBEAAAABD9D/iAgIBJL2N58gov+hCwBWUDggRAAAAHADAJ0BKgkAFAA/OYS6U68opagwCAHgJwlsAJ0ygANL9mGSIAD+di1cuz0V/43PExO75DckcXbBcHnWOqzg61CHAAAA"
+  },
+  "/projects/glass-lab/surfaces.png": {
+    "original": "/projects/glass-lab/surfaces.png",
+    "width": 1028,
+    "height": 560,
+    "srcset": {
+      "400": "/optimized/projects/glass-lab/surfaces-400w.png",
+      "800": "/optimized/projects/glass-lab/surfaces-800w.png"
+    },
+    "webp": {
+      "400": "/optimized/projects/glass-lab/surfaces-400w.webp",
+      "800": "/optimized/projects/glass-lab/surfaces-800w.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAACwAgCdASoUAAsAPzmEuVO+qKWisAgD0CcJaQAAeyAA/uvq2MJj8wKDBCggAA=="
+  },
+  "/projects/glass-lab/title.png": {
+    "original": "/projects/glass-lab/title.png",
+    "width": 1600,
+    "height": 435,
+    "srcset": {
+      "400": "/optimized/projects/glass-lab/title-400w.png",
+      "800": "/optimized/projects/glass-lab/title-800w.png",
+      "1200": "/optimized/projects/glass-lab/title-1200w.png",
+      "1600": "/optimized/projects/glass-lab/title-1600w.png"
+    },
+    "webp": {
+      "400": "/optimized/projects/glass-lab/title-400w.webp",
+      "800": "/optimized/projects/glass-lab/title-800w.webp",
+      "1200": "/optimized/projects/glass-lab/title-1200w.webp",
+      "1600": "/optimized/projects/glass-lab/title-1600w.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADwAgCdASoUAAUAPzmGuVOvKSWisAgB4CcJZACdADCSYAD+2BtnAZ5HlSvYP29FgG7JcAmJ3ifOvM3BIAAAAA=="
+  },
+  "/projects/glass-lab/tools.png": {
+    "original": "/projects/glass-lab/tools.png",
+    "width": 552,
+    "height": 600,
+    "srcset": {
+      "400": "/optimized/projects/glass-lab/tools-400w.png"
+    },
+    "webp": {
+      "400": "/optimized/projects/glass-lab/tools-400w.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADwAgCdASoSABQAPzmOula0qaUjqA1SkCcJaQAAPZgsAAD+7Znhx/0BM2E1dBAQ0AAAAA=="
   },
   "/projects/homebrew-tools/cover.png": {
     "original": "/projects/homebrew-tools/cover.png",
@@ -690,6 +878,38 @@
       "400": "/optimized/projects/pinfold/stars-400w.webp"
     },
     "blur": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAACwAgCdASoJABQAPzmGuVQvKSWjMAgB4CcJZwAAeyAA/um9Zy8LyjBeZNHEI0m71AAAAA=="
+  },
+  "/projects/remarkable/fonts.png": {
+    "original": "/projects/remarkable/fonts.png",
+    "width": 951,
+    "height": 1044,
+    "srcset": {
+      "400": "/optimized/projects/remarkable/fonts-400w.png",
+      "800": "/optimized/projects/remarkable/fonts-800w.png"
+    },
+    "webp": {
+      "400": "/optimized/projects/remarkable/fonts-400w.webp",
+      "800": "/optimized/projects/remarkable/fonts-800w.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAADwAgCdASoSABQAPzmUwVmvKicjqAgB4CcJaQAAPbSQAAD+7jZed9LgAAA="
+  },
+  "/projects/remarkable/pause.png": {
+    "original": "/projects/remarkable/pause.png",
+    "width": 1600,
+    "height": 1096,
+    "srcset": {
+      "400": "/optimized/projects/remarkable/pause-400w.png",
+      "800": "/optimized/projects/remarkable/pause-800w.png",
+      "1200": "/optimized/projects/remarkable/pause-1200w.png",
+      "1600": "/optimized/projects/remarkable/pause-1600w.png"
+    },
+    "webp": {
+      "400": "/optimized/projects/remarkable/pause-400w.webp",
+      "800": "/optimized/projects/remarkable/pause-800w.webp",
+      "1200": "/optimized/projects/remarkable/pause-1200w.webp",
+      "1600": "/optimized/projects/remarkable/pause-1600w.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAADQAgCdASoUAA4APzmIuVQvKSWjMAgB4CcJZwAAhSoAAP7s+HocqxIIdiW9WCgA"
   },
   "/projects/this-site/desktop.png": {
     "original": "/projects/this-site/desktop.png",
