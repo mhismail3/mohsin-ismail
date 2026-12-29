@@ -54,13 +54,3 @@ export function loadProjects() {
       return { slug: data.slug || folder, folder, file, dir: path.join(dir, folder), data, content };
     });
 }
-
-/** Mini posts have no title; use a short excerpt so page titles never show the raw slug. */
-export function postTitle(post, excerptFn) {
-  if (post.data.title) return String(post.data.title);
-  if (post.data.type === 'mini') {
-    const text = excerptFn(post.content, 60);
-    return text || 'Note';
-  }
-  return post.slug;
-}

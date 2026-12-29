@@ -101,6 +101,22 @@
     },
     "blur": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAAAQAwCdASoUAA4APzmGulQ0qSWjMAgCkCcJaQAAetFIHAAA/uv3DjKxMMwAAA=="
   },
+  "/projects/frontier-economics/chart.png": {
+    "original": "/projects/frontier-economics/chart.png",
+    "width": 1280,
+    "height": 633,
+    "srcset": {
+      "400": "/optimized/projects/frontier-economics/chart-400w.png",
+      "800": "/optimized/projects/frontier-economics/chart-800w.png",
+      "1200": "/optimized/projects/frontier-economics/chart-1200w.png"
+    },
+    "webp": {
+      "400": "/optimized/projects/frontier-economics/chart-400w.webp",
+      "800": "/optimized/projects/frontier-economics/chart-800w.webp",
+      "1200": "/optimized/projects/frontier-economics/chart-1200w.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAADwAgCdASoUAAoAPzmGulOvKKWisAgB4CcJZwDG9DBsAAD+7Y43vf2AAAA="
+  },
   "/projects/homebrew-tools/cover.png": {
     "original": "/projects/homebrew-tools/cover.png",
     "width": 1024,
@@ -620,6 +636,90 @@
       "400": "/optimized/projects/pdf-merger/gallery-5-400w.webp"
     },
     "blur": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAADQAgCdASoUAAoAPzmGulQvKSWosAgB4CcJZwAAhAwAAP7tN9Fsc/hnqAAAAA=="
+  },
+  "/projects/pinfold/campaign.jpg": {
+    "original": "/projects/pinfold/campaign.jpg",
+    "width": 2880,
+    "height": 1420,
+    "srcset": {
+      "400": "/optimized/projects/pinfold/campaign-400w.jpg",
+      "800": "/optimized/projects/pinfold/campaign-800w.jpg",
+      "1200": "/optimized/projects/pinfold/campaign-1200w.jpg",
+      "1600": "/optimized/projects/pinfold/campaign-1600w.jpg"
+    },
+    "webp": {
+      "400": "/optimized/projects/pinfold/campaign-400w.webp",
+      "800": "/optimized/projects/pinfold/campaign-800w.webp",
+      "1200": "/optimized/projects/pinfold/campaign-1200w.webp",
+      "1600": "/optimized/projects/pinfold/campaign-1600w.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADwAgCdASoUAAoAPzmGuVOvKSWsMAgB4CcJZQDCgDBsAAD+685on3Z4vaSKhmwAAAA="
+  },
+  "/projects/pinfold/draw.jpg": {
+    "original": "/projects/pinfold/draw.jpg",
+    "width": 643,
+    "height": 1397,
+    "srcset": {
+      "400": "/optimized/projects/pinfold/draw-400w.jpg"
+    },
+    "webp": {
+      "400": "/optimized/projects/pinfold/draw-400w.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAAAQAwCdASoJABQAPzmGulQvKSWjMAgB4CcJZQAAetFZJfQA/uxgL1UtU6e1tz8RRrAAAA=="
+  },
+  "/projects/pinfold/endless.jpg": {
+    "original": "/projects/pinfold/endless.jpg",
+    "width": 643,
+    "height": 1397,
+    "srcset": {
+      "400": "/optimized/projects/pinfold/endless-400w.jpg"
+    },
+    "webp": {
+      "400": "/optimized/projects/pinfold/endless-400w.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADQAgCdASoJABQAPzmEuVOvKKWisAgB4CcJZwAAhAwAAP7tNVILNJB0auja6L1fAQAAAA=="
+  },
+  "/projects/pinfold/stars.jpg": {
+    "original": "/projects/pinfold/stars.jpg",
+    "width": 643,
+    "height": 1397,
+    "srcset": {
+      "400": "/optimized/projects/pinfold/stars-400w.jpg"
+    },
+    "webp": {
+      "400": "/optimized/projects/pinfold/stars-400w.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAACwAgCdASoJABQAPzmGuVQvKSWjMAgB4CcJZwAAeyAA/um9Zy8LyjBeZNHEI0m71AAAAA=="
+  },
+  "/projects/this-site/desktop.png": {
+    "original": "/projects/this-site/desktop.png",
+    "width": 1440,
+    "height": 900,
+    "srcset": {
+      "400": "/optimized/projects/this-site/desktop-400w.png",
+      "800": "/optimized/projects/this-site/desktop-800w.png",
+      "1200": "/optimized/projects/this-site/desktop-1200w.png"
+    },
+    "webp": {
+      "400": "/optimized/projects/this-site/desktop-400w.webp",
+      "800": "/optimized/projects/this-site/desktop-800w.webp",
+      "1200": "/optimized/projects/this-site/desktop-1200w.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRjQAAABXRUJQVlA4ICgAAACwAgCdASoUAA0APzmGulQvKSWjMAgB4CcJaQAAeyAA/u5goVueEAAA"
+  },
+  "/projects/this-site/phone.png": {
+    "original": "/projects/this-site/phone.png",
+    "width": 1170,
+    "height": 2532,
+    "srcset": {
+      "400": "/optimized/projects/this-site/phone-400w.png",
+      "800": "/optimized/projects/this-site/phone-800w.png"
+    },
+    "webp": {
+      "400": "/optimized/projects/this-site/phone-400w.webp",
+      "800": "/optimized/projects/this-site/phone-800w.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAADQAgCdASoJABQAPzmEuVOvKKWisAgB4CcJaQAAfUWAAP7sMu94VGO4uZAAAA=="
   },
   "/projects/tron/cover.png": {
     "original": "/projects/tron/cover.png",

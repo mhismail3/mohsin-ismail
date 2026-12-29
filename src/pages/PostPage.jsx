@@ -241,7 +241,7 @@ const PostPage = () => {
   const nextPost = postIndex !== -1 && postIndex > 0 ? posts[postIndex - 1] : null;
 
   usePageTitle(
-    post ? `${post.title} - Mohsin Ismail` : 'Post Not Found - Mohsin Ismail',
+    post ? `${post.pageTitle} - Mohsin Ismail` : 'Post Not Found - Mohsin Ismail',
     { scrollToTop: true, scrollBehavior: 'auto' }
   );
 

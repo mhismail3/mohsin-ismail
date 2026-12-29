@@ -16,7 +16,8 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { publishedPosts, loadProjects, postTitle } from './content.mjs';
+import { publishedPosts, loadProjects } from './content.mjs';
+import { createExcerpt, postTitle } from '../src/utils/postMetadata.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -43,36 +44,13 @@ const DEFAULT_IMAGE = `${SITE_URL}/og-image.png`;
 const TWITTER_HANDLE = '@mohsin__ismail';
 
 /**
- * Strip markdown formatting from text to create clean descriptions
- */
-function stripMarkdown(text = '') {
-  return text
-    .replace(/```[\s\S]*?```/g, ' ')           // Remove code blocks
-    .replace(/`([^`]*)`/g, '$1')               // Inline code → just the code text
-    .replace(/!\[[^\]]*]\([^)]+\)/g, ' ')      // Remove images entirely
-    .replace(/\[([^\]]*)\]\([^)]+\)/g, '$1')   // Links → just the link text
-    .replace(/[#>*_~\-]/g, ' ')                // Remove markdown syntax chars
-    .replace(/\s+/g, ' ')                      // Collapse whitespace
-    .trim();
-}
-
-/**
- * Create excerpt from content (first ~160 chars for meta description)
- */
-function createExcerpt(content, maxLength = 160) {
-  const cleaned = stripMarkdown(content);
-  if (cleaned.length <= maxLength) return cleaned;
-  return cleaned.slice(0, maxLength - 3).trim() + '...';
-}
-
-/**
  * Posts with a public URL (skips `exclude: true`; drafts/ is never built).
  * Throws on bad frontmatter so the build fails loudly instead of dropping a page.
  */
 function getAllPosts() {
   return publishedPosts().map((post) => ({
     slug: post.slug,
-    title: postTitle(post, createExcerpt),
+    title: postTitle(post),
     date: post.data.date,
     tags: post.data.tags || [],
     excerpt: createExcerpt(post.content),

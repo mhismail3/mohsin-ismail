@@ -1,61 +1,25 @@
 ---
-title: Homebrew Tools
+title: "Homebrew Tools"
 slug: homebrew-tools
 date: 2025-12-19
-summary: A personal Homebrew tap providing CLI utilities built for rapid development and AI SDK integration. Starting with mistral-ocr for intelligent text extraction from images.
-github: https://github.com/mhismail3/homebrew-tools
+status: "Public"
+summary: "My Homebrew tap for small command line tools, including things3 and tron-twitter."
 tags:
-  - Python
-  - Ruby
-  - Homebrew
-  - CLI Tools
-  - AI/ML
-  - OCR
-status: "🔄 Active"
+  - homebrew
+  - cli
+  - tools
+github: https://github.com/mhismail3/homebrew-tools
 cover: cover.png
-gallery:
-  - gallery-1.png
-  - gallery-2.png
 ---
 
-After building [Moose's Toolbox](/portfolio/mooses-toolbox/) - a collection of browser-based HTML tools - I realized the same lightweight, single-purpose philosophy could work well as CLI utilities. Instead of navigating to a webpage, these tools integrate directly into terminal workflows and pair naturally with AI SDK features for automation.
+When I [first wrote about this tap](/posts/2025-12-19-from-html-tools-to-homebrew-cli-tools), the example I used was a command for extracting text from screenshots. If you try to install it using the instructions in that post today, you won't find it. I took the OCR tools out in January.
 
-Homebrew Tools is a personal tap that makes installing and updating these utilities trivial:
+The two formulas in there now are `things3`, for working with Things from the terminal, and [tron-twitter](https://github.com/mhismail3/tron-twitter), a command line interface to X built on top of [Twikit](https://github.com/d60/twikit).
 
-```bash
-brew tap mhismail3/tools
-brew install mistral-ocr
-```
+### Keeping track of what I've seen
 
-### Architecture Philosophy
+Say I have a script that checks for new mentions and does something with them. The CLI can tell me what it found, but it doesn't know whether the rest of my script actually finished.
 
-Each tool follows the same pattern I established with Moose's Toolbox: small, focused, and easy to understand. But unlike browser tools, CLI utilities can integrate into shell scripts, CI/CD pipelines, and AI agent workflows without any UI friction.
+In version 0.6.0 I moved the responsibility for saving that state out of the CLI. Pass in the bookmark from the previous run as an environment variable and you get back the new items and an updated bookmark as JSON. Now the script can wait until it's done processing the results before saving its place.
 
-The repository structure keeps each tool self-contained with its own formula, making it straightforward to add new utilities as needs arise. Python handles the core logic, while Ruby formulas manage Homebrew integration.
-
-### Current Tools
-
-**mistral-ocr** extracts text from images using Mistral's vision API. It supports PNG, JPEG, WebP, and AVIF formats up to 50MB, with output options for stdout, files, or clipboard. This makes it trivial to pipe OCR results into other commands or LLM prompts.
-
-```bash
-# Extract text to clipboard
-mistral-ocr image.png -o clipboard
-
-# Pipe to another command
-mistral-ocr screenshot.png | grep "error"
-
-# Save to file
-mistral-ocr document.jpg -o output.txt
-```
-
-### Why Homebrew?
-
-Homebrew provides version management, dependency handling, and automatic updates - all the infrastructure that would otherwise need manual maintenance. Users install tools with one command and get updates through their normal `brew upgrade` workflow.
-
-For development, the tap structure makes testing straightforward. Each formula includes installation instructions, dependency declarations, and test cases. Adding a new tool means writing the Python utility and a corresponding Ruby formula.
-
-### AI SDK Integration
-
-These CLI tools work seamlessly with AI SDK tool calling. Instead of asking an agent to generate ad-hoc scripts, they can invoke pre-built, tested utilities with clear interfaces. The `mistral-ocr` tool, for example, becomes a reliable OCR primitive that agents can use without worrying about implementation details.
-
-This approach scales better than HTML tools for automation; no browser required, no CORS restrictions, and straightforward integration with existing terminal-based workflows.
+The [formulas are on GitHub](https://github.com/mhismail3/homebrew-tools).

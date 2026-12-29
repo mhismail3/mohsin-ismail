@@ -1,4 +1,5 @@
 import { parseDate } from '../utils/formatDate';
+import { postTitle } from '../utils/postMetadata';
 import {
   parseFrontmatter,
   stripMarkdown,
@@ -405,6 +406,7 @@ const buildPost = ([path, raw]) => {
   return {
     slug,
     title: data.title || (postType === 'mini' ? null : slug),
+    pageTitle: postTitle({ data, content, slug }),
     type: postType,
     date: data.date || new Date().toISOString(),
     dateValue: parseDate(data.date),
