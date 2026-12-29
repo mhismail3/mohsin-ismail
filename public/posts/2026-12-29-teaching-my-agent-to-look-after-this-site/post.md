@@ -1,6 +1,7 @@
 ---
 title: "Teaching my agent to look after this site"
-date: "2026-12-29T10:37:07-08:00"
+date: "2026-12-29T10:52:27-08:00"
+workDate: "2026-10-15"
 tags:
   - website update
   - tron

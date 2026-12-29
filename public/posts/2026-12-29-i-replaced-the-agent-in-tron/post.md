@@ -1,6 +1,7 @@
 ---
 title: "I replaced the agent in Tron"
-date: "2026-12-29T10:37:10-08:00"
+date: "2026-12-29T10:52:27-08:00"
+workDate: "2026-08-12"
 tags:
   - tron
   - agents

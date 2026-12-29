@@ -1,6 +1,7 @@
 ---
 title: "I had the same model on my chart twice"
-date: "2026-12-29T10:37:09-08:00"
+date: "2026-12-29T10:52:27-08:00"
+workDate: "2026-08-28"
 tags:
   - ai
   - visualization

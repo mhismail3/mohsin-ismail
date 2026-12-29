@@ -1,6 +1,6 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { formatDateParts } from '../../utils/formatDate';
+import PostDate from './PostDate';
 import { useTapFeedback, useShimmerFollowGroup, useIsTouch } from '../../hooks';
 import { Icon, Pill } from '../ui';
 import MiniPostContent from './MiniPostContent';
@@ -166,10 +166,7 @@ const PostCard = React.forwardRef(({
             ref={isTouch ? undefined : eyebrowRef}
             className={`eyebrow${isTouch ? '' : ' eyebrow-shimmer shimmer-hidden'}`}
           >
-            {(() => {
-              const { datePart, timePart } = formatDateParts(post.date);
-              return <>{datePart}<span className="eyebrow-dot">•</span>{timePart}</>;
-            })()}
+            <PostDate post={post} />
           </div>
           {isMini ? (
             /* Mini post: title and content always rendered inline */

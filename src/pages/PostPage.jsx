@@ -2,7 +2,7 @@ import React, { useState, useRef, useMemo, useEffect, useCallback } from 'react'
 import { useParams, useNavigate, Link } from 'react-router-dom';
 import { usePageTitle, useTouchHover, useTapFeedback, useInternalLinkNavigation, useShimmerFollow, useIsTouch } from '../hooks';
 import { posts } from '../data';
-import { formatDateParts } from '../utils/formatDate';
+import PostDate from '../components/features/PostDate';
 import { AboutPanel, CodeBlock, FootnotePopupManager, Lightbox, PostImage, TableOfContents } from '../components/features';
 import { Pill } from '../components/ui';
 
@@ -266,10 +266,7 @@ const PostPage = () => {
         <div className="post-page-head">
           <Link to="/blog" className="back-link" {...getTapProps()}>← All Posts</Link>
           <div className="eyebrow">
-            {(() => {
-              const { datePart, timePart } = formatDateParts(post.date);
-              return <>{datePart}<span className="eyebrow-dot">•</span>{timePart}</>;
-            })()}
+            <PostDate post={post} showPublication />
           </div>
           <h1 
             ref={isTouch ? titleRef : shimmerRef}

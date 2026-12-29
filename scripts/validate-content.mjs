@@ -17,7 +17,7 @@ const rel = (f) => path.relative(ROOT_DIR, f);
 const err = (file, msg) => errors.push(`${rel(file)}: ${msg}`);
 const warn = (file, msg) => warnings.push(`${rel(file)}: ${msg}`);
 
-const POST_KEYS = new Set(['title', 'date', 'tags', 'type', 'exclude', 'enableTableOfContents']);
+const POST_KEYS = new Set(['title', 'date', 'workDate', 'tags', 'type', 'exclude', 'enableTableOfContents']);
 const PROJECT_KEYS = new Set(['title', 'slug', 'date', 'summary', 'github', 'live', 'tags', 'status', 'cover', 'gallery', 'excludeCoverFromCarousel']);
 const SLUG_RE = /^\d{4}-\d{2}-\d{2}-[a-z0-9-]+$/;
 
@@ -68,6 +68,14 @@ for (const p of [...posts, ...drafts]) {
   const { data } = p;
   if (!SLUG_RE.test(p.slug)) warn(p.file, `folder name should be YYYY-MM-DD-kebab-title (got "${p.slug}")`);
   if (!validDate(data.date)) err(p.file, 'missing or invalid `date` (use ISO with offset, e.g. "2026-03-08T13:20:00-08:00")');
+  if (data.workDate !== undefined) {
+    const { workDate, date } = data;
+    if (typeof workDate !== 'string' || !validDate(workDate) ||
+        new Date(workDate).toISOString().slice(0, 10) !== workDate ||
+        typeof date !== 'string' || workDate > date.slice(0, 10)) {
+      err(p.file, 'use a quoted YYYY-MM-DD workDate no later than the quoted publication date');
+    }
+  }
   const type = data.type || 'long';
   if (!['long', 'mini'].includes(type)) err(p.file, `unknown type "${data.type}" (long | mini)`);
   if (type === 'long' && !data.title) err(p.file, 'long posts need a `title`');

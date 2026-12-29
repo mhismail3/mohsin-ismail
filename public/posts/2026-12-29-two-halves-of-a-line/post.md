@@ -1,6 +1,7 @@
 ---
 title: "When did the ball hit the line?"
-date: "2026-12-29T10:37:11-08:00"
+date: "2026-12-29T10:52:27-08:00"
+workDate: "2026-10-21"
 tags:
   - pinfold
   - games

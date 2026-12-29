@@ -1,6 +1,7 @@
 ---
 type: mini
-date: "2026-12-29T10:37:02-08:00"
+date: "2026-12-29T10:52:27-08:00"
+workDate: "2026-07-09"
 tags:
   - dotfiles
   - agents

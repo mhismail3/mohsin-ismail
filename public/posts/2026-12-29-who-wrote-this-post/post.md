@@ -1,6 +1,6 @@
 ---
 title: "Who wrote this post?"
-date: "2026-12-29T10:37:06-08:00"
+date: "2026-12-29T10:52:27-08:00"
 tags:
   - tron
   - agents
