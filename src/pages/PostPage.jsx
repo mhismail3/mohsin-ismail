@@ -266,7 +266,7 @@ const PostPage = () => {
         <div className="post-page-head">
           <Link to="/blog" className="back-link" {...getTapProps()}>← All Posts</Link>
           <div className="eyebrow">
-            <PostDate post={post} showPublication />
+            <PostDate post={post} />
           </div>
           <h1 
             ref={isTouch ? titleRef : shimmerRef}

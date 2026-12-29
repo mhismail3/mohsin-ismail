@@ -53,6 +53,14 @@
     },
     "blur": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAADwAgCdASoUAAwAPzmGuVQvKSWjMAgB4CcJZwDImC0kAAD+7fWWS05nOl4EAA=="
   },
+  "/posts/2026-12-29-guessing-the-gap/results.png": {
+    "original": "/posts/2026-12-29-guessing-the-gap/results.png",
+    "width": 390,
+    "height": 844,
+    "srcset": {},
+    "webp": {},
+    "blur": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAADQAgCdASoJABQAPzmEuVOvKKWisAgB4CcJaQAAfKAAAP7s+LjsRqggcOgQAA=="
+  },
   "/posts/2026-12-29-my-last-tap/handover.png": {
     "original": "/posts/2026-12-29-my-last-tap/handover.png",
     "width": 1600,
@@ -248,6 +256,32 @@
       "1200": "/optimized/projects/frontier-economics/chart-1200w.webp"
     },
     "blur": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAADwAgCdASoUAAoAPzmGulOvKKWisAgB4CcJZwDG9DBsAAD+7Y43vf2AAAA="
+  },
+  "/projects/gapyear/hint.png": {
+    "original": "/projects/gapyear/hint.png",
+    "width": 1680,
+    "height": 980,
+    "srcset": {
+      "400": "/optimized/projects/gapyear/hint-400w.png",
+      "800": "/optimized/projects/gapyear/hint-800w.png",
+      "1200": "/optimized/projects/gapyear/hint-1200w.png",
+      "1600": "/optimized/projects/gapyear/hint-1600w.png"
+    },
+    "webp": {
+      "400": "/optimized/projects/gapyear/hint-400w.webp",
+      "800": "/optimized/projects/gapyear/hint-800w.webp",
+      "1200": "/optimized/projects/gapyear/hint-1200w.webp",
+      "1600": "/optimized/projects/gapyear/hint-1600w.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAADwAgCdASoUAAwAPzmGuVOvKSWisAgB4CcJZwCAAAz64AD+7bjaSblZ2rOMSAAA"
+  },
+  "/projects/gapyear/round.png": {
+    "original": "/projects/gapyear/round.png",
+    "width": 390,
+    "height": 844,
+    "srcset": {},
+    "webp": {},
+    "blur": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAAAQAwCdASoJABQAPzmYvlYvLCajsAgB4CcJZwABQ2E1PWAA/vD3buOy+qGT7LrVwAgAAA=="
   },
   "/projects/glass-lab/button.png": {
     "original": "/projects/glass-lab/button.png",
