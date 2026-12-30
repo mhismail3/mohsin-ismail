@@ -4,8 +4,10 @@ slug: remarkable
 date: 2026-10-13
 summary: "A notebook on my reMarkable Paper Pro Move where Tron writes back in ink."
 status: "Experiment"
-cover: fonts.png
+cover: cover.jpg
+excludeCoverFromCarousel: true
 gallery:
+  - fonts.png
   - src: pause.png
     caption: "How long to wait after I lift the pen, using the adaptive setting. Illustrative examples."
 tags:

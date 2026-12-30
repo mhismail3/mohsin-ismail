@@ -10,7 +10,7 @@ tags:
   - swift
   - spritekit
 live: https://apps.apple.com/us/app/pinfold-ball-trap/id6825185066
-cover: campaign.jpg
+cover: cover.jpg
 excludeCoverFromCarousel: true
 gallery:
   - draw.jpg

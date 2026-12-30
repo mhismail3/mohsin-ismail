@@ -4,8 +4,10 @@ slug: glass-lab
 date: 2026-11-06
 summary: "An iPhone app for playing around with the way a sheet opens, moves and closes."
 status: "Prototype"
-cover: button.png
+cover: cover.jpg
+excludeCoverFromCarousel: true
 gallery:
+  - button.png
   - src: title.png
     caption: "The close button and the title while the sheet grows."
   - src: surfaces.png

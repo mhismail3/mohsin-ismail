@@ -257,6 +257,22 @@
     },
     "blur": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAADwAgCdASoUAAoAPzmGulOvKKWisAgB4CcJZwDG9DBsAAD+7Y43vf2AAAA="
   },
+  "/projects/gapyear/cover.jpg": {
+    "original": "/projects/gapyear/cover.jpg",
+    "width": 1536,
+    "height": 1024,
+    "srcset": {
+      "400": "/optimized/projects/gapyear/cover-400w.jpg",
+      "800": "/optimized/projects/gapyear/cover-800w.jpg",
+      "1200": "/optimized/projects/gapyear/cover-1200w.jpg"
+    },
+    "webp": {
+      "400": "/optimized/projects/gapyear/cover-400w.webp",
+      "800": "/optimized/projects/gapyear/cover-800w.webp",
+      "1200": "/optimized/projects/gapyear/cover-1200w.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAACwAwCdASoUAA0APzmGvFQvKSYjMAgB4CcJZQDE2BuZx4mR3WIAAAD+1do0chyUwQXkY9Gjelsbr0tgzwAAAA=="
+  },
   "/projects/gapyear/hint.png": {
     "original": "/projects/gapyear/hint.png",
     "width": 1680,
@@ -294,6 +310,22 @@
       "400": "/optimized/projects/glass-lab/button-400w.webp"
     },
     "blur": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4WAoAAAAQAAAACAAAEwAAQUxQSBEAAAABD9D/iAgIBJL2N58gov+hCwBWUDggRAAAAHADAJ0BKgkAFAA/OYS6U68opagwCAHgJwlsAJ0ygANL9mGSIAD+di1cuz0V/43PExO75DckcXbBcHnWOqzg61CHAAAA"
+  },
+  "/projects/glass-lab/cover.jpg": {
+    "original": "/projects/glass-lab/cover.jpg",
+    "width": 1536,
+    "height": 1024,
+    "srcset": {
+      "400": "/optimized/projects/glass-lab/cover-400w.jpg",
+      "800": "/optimized/projects/glass-lab/cover-800w.jpg",
+      "1200": "/optimized/projects/glass-lab/cover-1200w.jpg"
+    },
+    "webp": {
+      "400": "/optimized/projects/glass-lab/cover-400w.webp",
+      "800": "/optimized/projects/glass-lab/cover-800w.webp",
+      "1200": "/optimized/projects/glass-lab/cover-1200w.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACwAwCdASoUAA0APzmGuVOvKSWisAgB4CcJYgC7ACDhbu3tc95XgAD+2lE0G/F0FwX830rCXqBKd2scaJ3CGWYqdOc75yc54xQAAA=="
   },
   "/projects/glass-lab/surfaces.png": {
     "original": "/projects/glass-lab/surfaces.png",
@@ -877,6 +909,22 @@
     },
     "blur": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADwAgCdASoUAAoAPzmGuVOvKSWsMAgB4CcJZQDCgDBsAAD+685on3Z4vaSKhmwAAAA="
   },
+  "/projects/pinfold/cover.jpg": {
+    "original": "/projects/pinfold/cover.jpg",
+    "width": 1536,
+    "height": 1024,
+    "srcset": {
+      "400": "/optimized/projects/pinfold/cover-400w.jpg",
+      "800": "/optimized/projects/pinfold/cover-800w.jpg",
+      "1200": "/optimized/projects/pinfold/cover-1200w.jpg"
+    },
+    "webp": {
+      "400": "/optimized/projects/pinfold/cover-400w.webp",
+      "800": "/optimized/projects/pinfold/cover-800w.webp",
+      "1200": "/optimized/projects/pinfold/cover-1200w.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAABwAwCdASoUAA0APzmGulQvKSWjMAgB4CcJaACw7CHhRqqd4WgA/c6x3PJvCmPl6OtlvifI6SHkEPCgC9oHehvXeNdTgfsmiQAAAA=="
+  },
   "/projects/pinfold/draw.jpg": {
     "original": "/projects/pinfold/draw.jpg",
     "width": 643,
@@ -912,6 +960,22 @@
       "400": "/optimized/projects/pinfold/stars-400w.webp"
     },
     "blur": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAACwAgCdASoJABQAPzmGuVQvKSWjMAgB4CcJZwAAeyAA/um9Zy8LyjBeZNHEI0m71AAAAA=="
+  },
+  "/projects/remarkable/cover.jpg": {
+    "original": "/projects/remarkable/cover.jpg",
+    "width": 1536,
+    "height": 1024,
+    "srcset": {
+      "400": "/optimized/projects/remarkable/cover-400w.jpg",
+      "800": "/optimized/projects/remarkable/cover-800w.jpg",
+      "1200": "/optimized/projects/remarkable/cover-1200w.jpg"
+    },
+    "webp": {
+      "400": "/optimized/projects/remarkable/cover-400w.webp",
+      "800": "/optimized/projects/remarkable/cover-800w.webp",
+      "1200": "/optimized/projects/remarkable/cover-1200w.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAABwAwCdASoUAA0APzmGu1OvKSYisAgB4CcJQAAIJE46r1lwPAAA/nGa0PlVl98qyRTWeO+3uI0H1aAQuYQrF12oxAAAAA=="
   },
   "/projects/remarkable/fonts.png": {
     "original": "/projects/remarkable/fonts.png",

@@ -5,8 +5,10 @@ date: 2026-11-18
 summary: "Six pairs of events a day. Guess how many years apart they happened."
 status: "Web game"
 live: https://gapyear.pages.dev/
-cover: round.png
+cover: cover.jpg
+excludeCoverFromCarousel: true
 gallery:
+  - round.png
   - src: hint.png
     caption: "Illustration of the narrowed range on the first question in Pop culture game 2. The actual game doesn’t mark the answer."
 tags:
